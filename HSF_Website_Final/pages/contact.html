@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Contact Horizon Scholars Foundation — get in touch, volunteer, partner, or donate."/>
+<title>Contact | Horizon Scholars Foundation</title>
+<link rel="icon" type="image/jpeg" href="../images/hsf-logo.jpeg"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+.contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start}
+.info-cards{display:flex;flex-direction:column;gap:14px}
+.info-card{background:var(--white);border-radius:var(--radius);padding:20px 24px;display:flex;gap:16px;align-items:flex-start;box-shadow:var(--shadow-sm);transition:var(--ease)}
+.info-card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+.info-card-icon{width:44px;height:44px;background:var(--teal-light);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.info-card-text h4{font-size:.85rem;font-weight:600;color:var(--teal);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.info-card-text p{font-size:.95rem;color:var(--text-muted);margin:0;line-height:1.5}
+.big-form-card{background:var(--white);border-radius:var(--radius-lg);padding:48px;box-shadow:var(--shadow-md)}
+.big-form-card h2{font-family:var(--font-display);font-size:1.7rem;color:var(--teal);margin-bottom:8px}
+.big-form-card>p{font-size:.95rem;color:var(--text-muted);margin-bottom:28px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.full-form{display:flex;flex-direction:column;gap:16px}
+.full-form input,.full-form select,.full-form textarea{width:100%;font-family:var(--font-body);font-size:.95rem;color:var(--text);background:var(--off-white);border:1.5px solid var(--border);border-radius:10px;padding:14px 16px;outline:none;transition:var(--ease)}
+.full-form input:focus,.full-form select:focus,.full-form textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(12,110,112,.1);background:var(--white)}
+.full-form textarea{resize:vertical;min-height:130px}
+.donate-section{background:var(--teal);padding:100px 0}
+.donate-inner{max-width:720px;margin:0 auto;text-align:center}
+.donate-inner h2{font-family:var(--font-display);font-size:clamp(2rem,3.5vw,2.8rem);color:var(--white);margin-bottom:14px}
+.donate-inner>p{color:rgba(255,255,255,.75);font-size:1.05rem;line-height:1.75;margin-bottom:40px}
+.donate-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:32px}
+.donate-tier{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius-lg);padding:24px 20px;cursor:pointer;transition:var(--ease);text-align:left}
+.donate-tier:hover,.donate-tier.active{background:rgba(255,255,255,.18);border-color:var(--orange);box-shadow:0 0 0 2px var(--orange)}
+.donate-tier .amount{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:#FFB347;margin-bottom:6px}
+.donate-tier .impact{font-size:.85rem;color:rgba(255,255,255,.7);line-height:1.5}
+.donate-custom{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.25);border-radius:12px;padding:16px 20px;color:var(--white);font-family:var(--font-body);font-size:1rem;outline:none;width:100%;margin-bottom:20px;text-align:center}
+.donate-custom::placeholder{color:rgba(255,255,255,.45)}
+.donate-custom:focus{border-color:var(--orange)}
+.volunteer-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.volunteer-img{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md)}
+.volunteer-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.volunteer-content p{font-size:1rem;line-height:1.8;color:var(--text-muted);margin-bottom:14px}
+.volunteer-roles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.role-tag{background:var(--white);border:1.5px solid var(--border);border-radius:8px;padding:10px 14px;font-size:.88rem;font-weight:500;color:var(--teal);text-align:center}
+@media(max-width:900px){.contact-grid,.donate-grid,.volunteer-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="../index.html" class="nav-logo"><img src="../images/hsf-logo.jpeg" alt="HSF Logo"/><div class="nav-logo-text">Horizon Scholars Foundation<span>Empowering Every Child</span></div></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="programs.html" class="nav-link">Programs</a></li>
+      <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      <li><a href="#donate" class="nav-cta">Donate Now</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container page-header-content">
+    <div class="breadcrumb"><a href="../index.html">Home</a><span>/</span><span>Contact</span></div>
+    <h1>Get in Touch</h1>
+    <p>Whether you are a donor, volunteer, partner, or a family seeking support — we are here for you.</p>
+  </div>
+</header>
+
+<section class="section-pad" style="background:var(--off-white);">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="tag teal">Reach Us</div>
+        <h2 class="section-title">We'd Love to Hear From You</h2>
+        <p style="font-size:1rem;line-height:1.8;color:var(--text-muted);margin-bottom:28px;">Have a question about our programs? Want to partner, volunteer, or support a child? Reach out — our team responds within 48 hours.</p>
+        <div class="info-cards">
+          <div class="info-card"><div class="info-card-icon">&#128205;</div><div class="info-card-text"><h4>Address</h4><p>Badagry, Lagos State, Nigeria</p></div></div>
+          <div class="info-card"><div class="info-card-icon">&#9993;</div><div class="info-card-text"><h4>Email</h4><p>Horizonscholarsfoundation@gmail.com</p></div></div>
+          <div class="info-card"><div class="info-card-icon">&#128100;</div><div class="info-card-text"><h4>Facebook</h4><p><a href="https://www.facebook.com/share/1TeXc2Br6t/" target="_blank" rel="noopener" style="color:var(--teal);">Horizon Scholars Foundation</a></p></div></div>
+          <div class="info-card"><div class="info-card-icon">&#128336;</div><div class="info-card-text"><h4>Office Hours</h4><p>Mon – Fri, 9:00 AM – 5:00 PM WAT</p></div></div>
+        </div>
+      </div>
+      <div class="big-form-card reveal reveal-delay-2">
+        <h2>Send a Message</h2>
+        <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+        <form class="full-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <input type="text" placeholder="First Name" required aria-label="First Name"/>
+            <input type="text" placeholder="Last Name" required aria-label="Last Name"/>
+          </div>
+          <input type="email" placeholder="Email Address" required aria-label="Email"/>
+          <input type="tel" placeholder="Phone Number (optional)" aria-label="Phone"/>
+          <select aria-label="Enquiry type">
+            <option value="" disabled selected>What is your enquiry about?</option>
+            <option value="volunteer">I want to volunteer</option>
+            <option value="donate">I want to donate</option>
+            <option value="partner">Partnership opportunity</option>
+            <option value="support">Seeking support for a child</option>
+            <option value="media">Media / Press enquiry</option>
+            <option value="other">Other</option>
+          </select>
+          <textarea placeholder="Your message..." aria-label="Message"></textarea>
+          <button type="submit" class="btn btn-teal" style="width:100%;justify-content:center;">Send Message &#8594;</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="donate-section" id="donate">
+  <div class="container">
+    <div class="donate-inner reveal">
+      <div class="tag" style="background:rgba(255,255,255,.12);color:rgba(255,255,255,.9);border-color:rgba(255,255,255,.2);">Make a Difference</div>
+      <h2>Support a Child's Future</h2>
+      <p>Every naira you give keeps a child in school, puts books in their hands, and builds the foundation for a brighter future.</p>
+      <div class="donate-grid">
+        <div class="donate-tier" onclick="selectTier(this)"><div class="amount">&#8358;5,000</div><div class="impact">Provides stationery and writing materials for one child for a full term.</div></div>
+        <div class="donate-tier active" onclick="selectTier(this)"><div class="amount">&#8358;10,000</div><div class="impact">Covers a school bag, textbooks, and uniform for one child for the session.</div></div>
+        <div class="donate-tier" onclick="selectTier(this)"><div class="amount">&#8358;25,000</div><div class="impact">Supports a child's full term of schooling including examination fees.</div></div>
+        <div class="donate-tier" onclick="selectTier(this)"><div class="amount">&#8358;50,000</div><div class="impact">Sponsors one scholar for an entire academic session with full mentorship support.</div></div>
+      </div>
+      <input class="donate-custom" type="text" placeholder="Or enter a custom amount (&#8358;)..." aria-label="Custom amount"/>
+      <a href="mailto:Horizonscholarsfoundation@gmail.com?subject=Donation Enquiry" class="btn btn-primary" style="display:inline-flex;padding:16px 48px;font-size:1rem;">Donate Now &#127805;</a>
+      <p style="font-size:.82rem;color:rgba(255,255,255,.45);margin-top:16px;">All donations go directly toward HSF registered programs in Nigeria.<br/>For bank transfer details, email Horizonscholarsfoundation@gmail.com</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" style="background:var(--off-white);">
+  <div class="container">
+    <div class="volunteer-grid">
+      <div class="volunteer-img reveal"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=700" alt="Volunteers at HSF" loading="lazy"/></div>
+      <div class="reveal reveal-delay-2">
+        <div class="tag teal">Join the Team</div>
+        <h2 class="section-title">Become a Volunteer</h2>
+        <p>Our volunteers are the engine behind everything we do. From teaching and mentoring to event coordination and community outreach — there is a place for you at HSF.</p>
+        <p>We welcome professionals, students, retirees, and anyone with a passion for children's education and welfare.</p>
+        <div class="volunteer-roles">
+          <div class="role-tag">&#128218; Academic Tutor</div>
+          <div class="role-tag">&#127973; Health Screener</div>
+          <div class="role-tag">&#127908; Community Outreach</div>
+          <div class="role-tag">&#128230; Event Support</div>
+          <div class="role-tag">&#128187; Administrative</div>
+          <div class="role-tag">&#127912; Creative Media</div>
+        </div>
+        <div style="margin-top:28px;"><a href="mailto:Horizonscholarsfoundation@gmail.com?subject=Volunteer Application" class="btn btn-teal">Apply to Volunteer &#8594;</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="footer-logo"><img src="../images/hsf-logo.jpeg" alt="HSF Logo"/><div class="footer-logo-text">Horizon Scholars Foundation<span>Empowering Every Child</span></div></div><p class="footer-desc">A child-focused NGO based in Badagry, Lagos State, dedicated to educational continuity, holistic welfare, and community empowerment across Nigeria.</p><div class="footer-social"><a href="https://www.facebook.com/share/1TeXc2Br6t/" target="_blank" rel="noopener" class="social-icon">f</a><a href="#" class="social-icon">&#128247;</a><a href="#" class="social-icon">&#120143;</a><a href="#" class="social-icon">in</a></div></div>
+      <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links"><li><a href="../index.html">Home</a></li><li><a href="about.html">About HSF</a></li><li><a href="programs.html">Our Programs</a></li><li><a href="gallery.html">Photo Gallery</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div class="footer-col"><h4>Programs</h4><ul class="footer-links"><li><a href="programs.html#back-to-school">Back-to-School Drive</a></li><li><a href="programs.html#scholar-support">Scholar Support</a></li><li><a href="programs.html#return-classroom">Return-to-Classroom</a></li><li><a href="programs.html#child-wellness">Child Wellness</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-contact-item"><span>&#128205;</span><span>Badagry, Lagos State, Nigeria</span></div><div class="footer-contact-item"><span>&#9993;</span><span>Horizonscholarsfoundation@gmail.com</span></div></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Horizon Scholars Foundation. All rights reserved.</span><span>Built with &#10084; for every child's future</span></div>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+<script>function selectTier(el){document.querySelectorAll('.donate-tier').forEach(t=>t.classList.remove('active'));el.classList.add('active');}</script>
+</body>
+</html>
